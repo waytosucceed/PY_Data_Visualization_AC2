@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python -Activities</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <style>
+        .output-image {
+            display: none;
+            margin-top: 20px;
+            width: 70%;
+            border: 2px solid #ccc;
+        }
+
+        #toggleBtn {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+    </style>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <div style="display: flex;font-size: 1.8rem;">
+        <div style="width: 50%;">
+            <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+        <a href="https://colab.research.google.com/drive/1lmsCxLZ-oR7js7kFYjsbLgKb8GM5g_Lc?usp=sharing" target="_blank" class="button">👉🏽 Open Template</a>
+    </p>
+        </div>
+        <div style="width: 50%;">
+            <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+         <a href="https://github.com/WayToSucceed-Coding/student_dataset.git" target="_blank" class="button">👉🏽 Data set</a>
+    </p>
+        </div>
+    </div>
+
+    
+   
+    <main style="width: 90%;">
+        <section id="activity1">
+            <h2>Activity:</h2>
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                   Task 1: Upload CSV File to Google Colab
+                </b>
+                <br><b>Step 1:</b> Click the folder icon on the left sidebar of Google Colab.
+<br><b>Step 2:</b> Click the upload icon (upload to session storage).
+<br><b>Step 3:</b> Select <b>student_performance.csv</b> from your computer.
+<br><b>Step 4:</b> Click “Open” and wait for the upload to complete.
+
+
+            </p>
+           
+            <p>
+                <b style="color: blueviolet;">Task 2: Import Libraries</b>
+                <br><b>Step 1:</b> Import the <b>pandas</b> library and give it the nickname <b>pd</b>.
+<br><b>Step 2:</b> Import the <b>pyplot</b> module from the <b>matplotlib</b> library and give it the nickname <b>plt</b>.
+                <div style="justify-content: center; display: flex; "> <img width="30%" src="./images/Image_31.png" alt=""></div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Task 3: Load and View the Dataset</b>
+                <br><b>Step 1:</b> Read the <b>student_performance.csv</b> file using the <b>read_csv()</b> function of the pandas library and store it in a DataFrame named <b>df</b>.
+<br><b>Step 2:</b> Display the first few rows of the dataset using the <b>head()</b> method.
+                <div style="justify-content: center; display: flex; "> <img width="70%" src="./images/Image_32.png" alt=""></div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Task 4: Create a Bar Chart</b>
+                <br><b>Step 1:</b> Count how many students chose each subject as their favorite using the <b>value_counts()</b> method on the <b>favorite_subject</b> column and store the result in the <b>favorite_counts</b> variable.
+<br><b>Step 2:</b> Create a bar chart using the <b>bar()</b> function of the <b>pyplot</b> module.
+<br><b>Step 3:</b> From favorite_counts, use:
+<ul>
+    <li><b>favorite_counts.index</b> as the x-values (subject names), and</li>
+<li><b>favorite_counts.values</b> as the y-values (number of students).</li>
+</ul>
+<p>
+    <b>Step 4:</b> Display the chart using the <b>show()</b> function of the pyplot module.
+</p>
+
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_33.png" alt=""></div>
+                <br><div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_34.png" alt=""></div>
+            </p>
+            
+            <p>
+                <b style="color: blueviolet;">Task 5: Add Labels and Title to the Bar Chart</b>
+                <br>Using the <b>bar chart created in Task 4</b>, complete the following steps:
+
+<br><b>Step 1:</b> Add a label to the x-axis using the <b>xlabel()</b> function of the <b>pyplot</b> module.
+<br><b>Step 2:</b> Add a label to the y-axis using the <b>ylabel()</b> function of the <b>pyplot</b> module.
+<br><b>Step 3:</b> Add a title to the chart using the <b>title()</b> function of the <b>pyplot</b> module.
+<br><b>Step 4:</b> Display the updated chart using the <b>show()</b> function of the <b>pyplot</b> module.
+            </p>
+            <p>
+               
+                 <div style="justify-content: center; display: flex; "> <img width="50%" src="./images/Image_35.png" alt=""></div>
+                 <br><div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_36.png" alt=""></div>
+            </p>
+          
+
+            <p>
+                <b style="color: blueviolet;">Task 6: Create a Line Graph</b>
+                <br><b>Step 1:</b> Use the lists <b>months</b> and <b>test_scores</b> provided in the notebook.
+<br><b>Step 2:</b> Use the <b>plot()</b> function of the pyplot module to create a line graph using <b>months</b> as the <b>x-values</b> and <b>test_scores</b> as the <b>y-values</b>.
+<br><b>Step 3:</b> Add the following styling options to the line graph:
+<br><b>marker='o'</b>, <b>linestyle='-'</b>, and <b>color='purple'</b>.
+<br><b>Step 4:</b> Add labels to the x-axis and y-axis using the <b>xlabel()</b> and <b>ylabel()</b> functions.
+<br><b>Step 5:</b> Add a title to the line graph using the <b>title()</b> function.
+<br><b>Step 6:</b> Display the line graph using the <b>show()</b> function of the pyplot module.
+                <div style="justify-content: center; display: flex; "> <img width="60%" src="./images/Image_37.png" alt=""></div>
+                <br><div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_38.png" alt=""></div>
+
+            </p>
+            <p>
+                <b style="color: blueviolet;">Task 7: Create a Pie Chart</b>
+                <br><b>Step 1:</b> Count how many students chose each subject as their favorite using the <b>value_counts()</b> method on the favorite_subject column and store the result in <b>favorite_counts</b> variable.
+<br><b>Step 2:</b> Create a pie chart using the <b>pie()</b> function of the <b>pyplot</b> module.
+<br><b>Step 3:</b> From favorite_counts, use:
+<ul>
+    <li><b>favorite_counts.values</b> as the values (number of students), and</li>
+<li><b>favorite_counts.index</b> as the y-values (subject names).</li>
+</ul>
+<p>
+    <b>Step 4:</b> Add the parameter <b>autopct='%1.1f%%'</b> to display percentages on each slice.
+<b>Step 5:</b> Add a title to the chart using the <b>title()</b> function of the <b>pyplot</b> module.
+<b>Step 6:</b> Display the pie chart using the <b>show()</b> function of the <b>pyplot</b> module.
+</p>
+                <div style="justify-content: center; display: flex; "> <img width="60%" src="./images/Image_39.png" alt=""></div>
+                <br><div style="justify-content: center; display: flex; "> <img width="40%" src="./images/Image_40.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;">Task 8: Add Colors and Visual Effects to the Pie Chart</b>
+               <br> Using the pie chart created in Task 7, complete the following steps:
+
+<br><b>Step 1:</b> Define a list of colors to use for the pie slices.
+<br><b>Step 2:</b> Use the <b>colors</b> parameter in the <b>pie()</b> function to apply these colors to the chart.
+<br><b>Step 3:</b> Use the <b>explode</b> parameter to pull out one or more slices for emphasis.
+<br><b>Step 4:</b> Set the <b>shadow</b> parameter to True to add a shadow effect to the chart.
+<br><b>Step 5:</b> Display the updated pie chart using the <b>show()</b> function of the pyplot module.
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_41.png" alt=""></div>
+                <br><div style="justify-content: center; display: flex; "> <img width="40%" src="./images/Image_42.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;">Task 9: Create a Scatter Plot</b>
+                <br><b>Step 1:</b> Calculate each student’s average score using their Math, Science, and English scores and store it as a new column in the DataFrame.
+<br><b>Step 2:</b> Create a scatter plot using the <b>scatter()</b> function of the pyplot module.
+<br><b>Step 3:</b> Use <b>study_hours</b> as <b>x-values</b> and <b>average_score</b> as <b>y-values</b>.
+<br><b>Step 4:</b> Set the <b>color</b> parameter to a color of your choice.
+<br><b>Step 5:</b> Set the <b>alpha</b> parameter to control the transparency of the points.
+<br><b>Step 6:</b> Add labels to the <b>x-axis</b> and <b>y-axis</b> using the <b>xlabel()</b> and <b>ylabel()</b> functions.
+<br><b>Step 7:</b> Add a title to the scatter plot using the <b>title()</b> function.
+<br><b>Step 8:</b> Display the scatter plot using the <b>show()</b> function of the <b>pyplot</b> module.
+                <div style="justify-content: center; display: flex; "> <img width="70%" src="./images/Image_43.png" alt=""></div>
+                <br><div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_44.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;">Task 10: Add Colors Based on Categories in Scatter Plot</b>
+                <br>Using the scatter plot created in Task 9, complete the following steps:
+
+<br><b>Step 1:</b> Create a dictionary that assigns a specific color to each grade level.
+<br><b>Step 2:</b> Map the grade column in the DataFrame to this color dictionary.
+<br><b>Step 3:</b> Use the mapped colors for the c parameter in the <b>scatter()</b> function.
+<br><b>Step 4:</b> Display the scatter plot using the <b>show()</b> function of the pyplot module.
+                <div style="justify-content: center; display: flex; "> <img width="70%" src="./images/Image_45.png" alt=""></div>
+                <br><div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_46.png" alt=""></div>
+            </p>
+
+           
+
+            <br><br>
+
+        </section>
+    </main>
+
+
+
+
+    <br>
+
+    <button class="challenge-btn" onclick="window.location.href='challenges.html'">Challenges</button>
+    <br> <br>
+    <script>
+        //  const toggleBtn = document.getElementById('toggleBtn');
+        //     const outputImage = document.getElementById('outputImage');
+
+        //     toggleBtn.addEventListener('click', () => {
+        //         const isVisible = outputImage.style.display === 'block';
+        //         outputImage.style.display = isVisible ? 'none' : 'block';
+        //         toggleBtn.textContent = isVisible ? 'Show Output' : 'Hide Output';
+        //     });
+
+
+        const toggleBtn = document.getElementById('toggleBtn');
+        const images = document.querySelectorAll('.output-image');
+
+        toggleBtn.addEventListener('click', () => {
+            const isVisible = images[0].style.display === 'block';
+
+            images.forEach(img => {
+                img.style.display = isVisible ? 'none' : 'block';
+            });
+
+            toggleBtn.textContent = isVisible ? 'Show Output' : 'Hide Output';
+        });
+
+
+        document.getElementById('show-answer-btn1').addEventListener('click', function () {
+            var img1 = document.getElementById('answer-img1');
+
+            if (img1.style.display === 'none' || img1.style.display === '') {
+                img1.style.display = 'block';
+                // img3.style.display = 'block'; // Show answer-img3 as well
+                this.textContent = 'Hide Answer';
+            } else {
+                img1.style.display = 'none';
+                // img3.style.display = 'none'; // Hide answer-img3 as well
+                this.textContent = 'Show Answer';
+            }
+        });
+        // document.addEventListener('DOMContentLoaded', function () {
+        //     for (let i = 1; i <= 1; i++) {
+        //         const showAnswerBtn = document.getElementById('show-answer-btn' + i);
+        //         const img = document.getElementById('answer-img' + i);
+
+        //         // Create the container div
+        //         const container = document.createElement('div');
+        //         container.classList.add('image-container');
+        //         img.parentNode.insertBefore(container, img);
+        //         container.appendChild(img);
+
+        //         // Create the full-screen icon
+        //         const icon = document.createElement('span');
+        //         icon.classList.add('fullscreen-icon');
+        //         icon.innerHTML = '⛶';
+        //         icon.style.color = 'white'; 
+        //         icon.style.display = 'none'; // Initially hide the icon
+        //         container.appendChild(icon);
+
+        //         // Event listener to show/hide image and icon
+        //         showAnswerBtn.addEventListener('click', function() {
+        //             if (img.style.display === 'none' || img.style.display === '') {
+        //                 img.style.display = 'block';
+        //                 icon.style.display = 'block'; // Show the icon when the image is displayed
+        //                 this.textContent = 'Hide Code';
+        //             } else {
+        //                 img.style.display = 'none';
+        //                 icon.style.display = 'none'; // Hide the icon when the image is hidden
+        //                 this.textContent = 'Show Code';
+        //             }
+        //         });
+
+        //         // Add full-screen functionality
+        //         icon.addEventListener('click', function () {
+        //             openFullscreen(img.src);
+        //         });
+
+        //         img.style.display = 'none'; // Initially hide the image
+        //     }
+        // });
+
+
+        // function openFullscreen(imageSrc) {
+        //     let fullScreenWindow = window.open("");
+        //     fullScreenWindow.document.write(`<img src="${imageSrc}" style="width: 100%; height: auro;">`);
+        //     fullScreenWindow.document.body.style.margin = "0";
+        //     fullScreenWindow.document.body.style.overflow = "hidden";
+        // }
+        function openFullscreen(imageSrc) {
+            let fullScreenWindow = window.open("");
+            fullScreenWindow.document.write(`
+        <img src="${imageSrc}" style="display: block; max-width: 100%; max-height: 100vh; margin: auto;">
+    `);
+            fullScreenWindow.document.body.style.margin = "0";
+        }
+
+
+
+    </script>
+
+
+</body>
+
+</html>
